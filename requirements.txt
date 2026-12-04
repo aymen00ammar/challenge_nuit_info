@@ -1,0 +1,23 @@
+# Smart Knee AI — Python Dependencies
+
+# Data / ML
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+torchaudio
+jupyter
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+pydantic
+
+# Auth
+PyJWT

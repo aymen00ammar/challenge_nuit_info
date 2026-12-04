@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="skBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="skGrad" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#skBg)" stroke="url(#skGrad)" stroke-width="2.5" />
+  <path d="M23 13 L29 31" stroke="url(#skGrad)" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M29 31 L22 51" stroke="url(#skGrad)" stroke-width="5.5" stroke-linecap="round" />
+  <circle cx="29" cy="31" r="7.5" fill="#0f172a" stroke="#22d3ee" stroke-width="3" />
+  <circle cx="29" cy="31" r="2.8" fill="#c084fc" />
+  <path d="M39 20 C45 25, 45 37, 39 42" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M44 15 C52 23, 52 39, 44 47" stroke="#c084fc" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+  <circle cx="39" cy="20" r="2.4" fill="#22d3ee" />
+  <circle cx="39" cy="42" r="2.4" fill="#c084fc" />
+</svg>
